@@ -1,9 +1,6 @@
 # dependencies
 node_modules/
 
-# Tailwind / build output
-output.css
-dist/
 
 # logs
 npm-debug.log*
